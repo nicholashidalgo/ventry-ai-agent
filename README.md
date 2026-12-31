@@ -37,5 +37,5 @@ Built using **OpenAI Custom GPT Actions** and **Make.com**, Ventry can send SMS 
 ### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/nicholasjh-work/ventry.git
-cd ventry
+git clone https://github.com/nicholashidalgo/ventry-ai-agent.git
+cd ventry-ai-agent
